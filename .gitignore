@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+# Spotter's raw data is not redistributed: put the 4 CSVs in data/ (see README).
+# The filled December chart file is an output, so it is committed.
+data/*.csv
+!data/december_chart_inputs.csv
+reports/_*.log
