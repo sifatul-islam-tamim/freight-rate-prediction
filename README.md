@@ -106,5 +106,6 @@ full write-up: `reports/report.pdf`.
 
 ## AI use
 
-An AI assistant (Claude) was used for coding help and experiment runs; all
-decisions and results were reviewed by me.
+I used Claude as an AI pair-programmer to move faster on implementation, experiment
+runs and drafting. I reviewed all code, verified every result with time-ordered
+validation and Spotter's scorer, and own every modelling decision.
